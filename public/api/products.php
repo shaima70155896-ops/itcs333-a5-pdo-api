@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
 
+// JSON CRUD endpoint for products.
+
 require_once __DIR__ . '/../../src/db.php';
 
 header('Content-Type: application/json');
